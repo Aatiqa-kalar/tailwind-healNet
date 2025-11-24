@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  
+    <title>HealNet</title>
+</head>
+<body>
+ <!-- nav section   -->
+
+<style>
+  @media (max-width: 768px) {
+    #navbar-cta.mobile-open {
+      background-color: #7990dc;
+    }
+    #navbar-cta.mobile-open a {
+      color: white !important;      
+      background-color: transparent !important; 
+    }
+    #navbar-cta.mobile-open a:hover {
+      color: #bea0f7 !important;  
+      background-color: transparent !important;
+    }
+    #navbar-cta.mobile-open a:active {
+      color: #0d0d0d !important;  
+      background-color: transparent !important;
+    }
+  }
+</style>
+
+</style>
+
+<nav class="bg-neutral-primary  w-full z-20 top-0 start-0 ">
+  <div class="max-w-screen-xl flex flex-wrap items-center justify-between mx-auto p-4">
+  <a href="https://flowbite.com/" class="flex items-center space-x-3 rtl:space-x-reverse">
+   <img src="./assest/Group 3.png" class="h-7 ml-16" alt="Flowbite Logo" />
+
+  </a>
+  <div class="inline-flex md:order-2 space-x-3 md:space-x-0 rtl:space-x-reverse">
+      <button type="button" class="bg-gradient-to-r from-blue-200 to-blue-500 p-6 text-white  rounded-lg px-4 py-2 hover:bg-brand-strong box-border border border-transparent focus:ring-4 focus:ring-brand-medium shadow-lg font-medium leading-5 focus:outline-none mr-16 cursor-pointer transform transition-transform duration-300 
+               hover:scale-105 ">Join Us</button>
+      <button data-collapse-toggle="navbar-cta" type="button" class=" inline-flex items-center p-2 w-9 h-9 justify-center text-sm text-body rounded-base md:hidden hover:bg-neutral-secondary-soft hover:text-heading focus:outline-none focus:ring-2 focus:ring-neutral-tertiary" aria-controls="navbar-cta" aria-expanded="false">
+        <span class="sr-only">Open main menu</span>
+        <svg class="w-6 h-6" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-width="2" d="M5 7h14M5 12h14M5 17h14"/></svg>
+    </button>
+  </div>
+  <div class="items-center justify-between hidden w-full md:flex md:w-auto md:order-1" id="navbar-cta">
+    <ul class="font-medium flex flex-col p-4 md:p-0 mt-4  rounded-base bg-neutral-secondary-soft md:flex-row md:space-x-8 rtl:space-x-reverse md:mt-0  md:bg-neutral-primary">
+      
+      <li>
+        <a href="#home" class="cursor-pointer hover:text-blue-800 block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Home</a>
+      </li>
+      <li>
+        <a href="#service" class="cursor-pointer hover:text-blue-800 block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Services</a>
+      </li>
+      <li>
+        <a href="#find" class="cursor-pointer hover:text-blue-800 block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Find Doctors</a>
+      </li>
+       <li>
+        <a href="#about" class="cursor-pointer hover:text-blue-800 block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">About us</a>
+      </li>
+       <li>
+        <a href="#blog" class="cursor-pointer hover:text-blue-800 block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Blog</a>
+      </li>
+       <li>
+        <a href="#cont" class="cursor-pointer hover:text-blue-800 block py-2 px-3 text-heading rounded hover:bg-neutral-tertiary md:hover:bg-transparent md:border-0 md:hover:text-fg-brand md:p-0 md:dark:hover:bg-transparent">Contact us</a>
+      </li>
+    </ul>
+  </div>
+  </div>
+</nav>
+
+<!-- hero section -->
+ <section class="text-gray-600 body-font ml-16 bg-cover bg-center " 
+         style="background-image: url('./assest/Vector\ 1.png');margin-top: 30px;" id="home">
+<div class="container mx-auto flex px-5 pt-24 pb-10 md:flex-row flex-col items-center">
+
+    <div class="lg:flex-grow md:w-1/2 lg:pr-24 md:pr-16 flex flex-col md:items-start md:text-left mb-16 md:mb-0 items-center text-center">
+      <h1 class="title-font sm:text-4xl text-3xl mb-4 font-bold text-gray-900 ">Your <span class="bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent">trusted partner</span> 
+        <br class="hidden lg:inline-block">in digital healthcare.
+      </h1>
+      <p class="mb-8 leading-relaxed"><span class="text-blue-600">Empowering Your Health at Every Step.</span> Experience personalized medical care from the comfort of your home. Connect with <span class="text-blue-600">certified doctors,</span> or  manage prescriptions, and schedule appointments with ease. Ready to take control of your health? <span class="text-blue-600">Get Started</span> or Book an Appointment today.</p>
+      <div class="flex justify-center">
+        <button class="inline-flex text-white bg-gradient-to-r from-blue-300 to-blue-500 border-0 py-2 px-6 focus:outline-none hover:bg-blue-600 rounded text-lg shadow-lg cursor-pointer transform transition-transform duration-300 
+               hover:scale-105">Book an appointment ></button>
+
+      </div>
+    </div>
+   <div class="relative lg:max-w-lg lg:w-full md:w-1/2 w-5/6 mr-16">
+  <!-- Background image -->
+  <img class="absolute inset-0 w-[386px] h-[420px] object-cover rounded -z-10 mt-14 ml-8 absolute inset-0 w-64 h-64 md:w-[386px] md:h-[420px] object-cover rounded -z-10 mt-10 md:mt-14 ml-2 md:ml-8" 
+       src="./assest/Rectangle 1.png" 
+       alt="background" />
+
+  <!-- Foreground image -->
+  <img class="relative object-cover h-[476px] w-[482px] object-center rounded " 
+       src="./assest/Doctor-PNG-File-Download-Free 1.png" 
+       alt="hero" />
+
+       <img class="absolute top-0 left-0 w-50 mt-96 -translate-x-20 lg:flex-grow md:w-1/2 w-full px-2 md:px-0" src="./assest/Frame 4.png" alt="" srcset="">
+              <img class="absolute top-0 left-0 w-50 mt-60 translate-x-80   max-[639px]:translate-x-50  " src="./assest/Frame 6.png" alt="" srcset="">
+              <img class="absolute top-0 left-0 w-60 mt-102 translate-x-60 max-[639px]:translate-x-40 " src="./assest/Frame 3.png" alt="" srcset="">
+</div>
+  </div>
+  <div>
+    <div>
+        <p class="-mt-20 text-gray-500 ml-4  max-[639px]:hidden">Trusted by millions across the globe:</p>
+        <img  class="mt-3  max-[639px]:translate-y-2" src="./assest/Group 10.png" alt="" srcset="">
+    </div>
+  </div>
+</section>
+<!-- box section -->
+<div class="w-full flex justify-center mt-10">
+  <div class="w-full max-w-5xl bg-blue-100 rounded-3xl shadow-xl p-6 md:p-10 border border-sky-200">
+    
+    <h2 class="text-2xl md:text-3xl font-semibold text-blue-600 mb-8">
+      Easily book an appointment in 3 simple steps.
+    </h2>
+
+    <form class="grid grid-cols-1 md:grid-cols-4 gap-4 items-end">
+
+      <!-- Email -->
+      <div>
+        <label class="flex items-center gap-2 text-gray-700 font-medium mb-1">
+         <img src="./assest/ic_round-email.png" alt="" srcset="">
+          Email Address
+        </label>
+        <input type="email" placeholder="Enter Your Email Address"
+          class="w-full border border-gray-300 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none" />
+      </div>
+
+      <!-- Contact Number -->
+      <div>
+        <label class="flex items-center gap-2 text-gray-700 font-medium mb-1">
+          <img src="./assest/ic_round-email (1).png" alt="" srcset="">
+          Contact Number
+        </label>
+        <input type="text" placeholder="Enter Your Contact Number"
+          class="w-full border border-gray-300 rounded-xl px-4 py-3 focus:ring-2 focus:ring-blue-500 outline-none" />
+      </div>
+
+      <!-- Date -->
+      <div>
+        <label class="flex items-center gap-2 text-gray-700 font-medium mb-1">
+          <img src="./assest/ic_round-email (2).png" alt="" srcset="">
+          Date of Appointment
+        </label>
+        <input type="date"
+          class="w-full border border-gray-300 rounded-xl px-4 py-3 text-gray-600 focus:ring-2 focus:ring-blue-500 outline-none" />
+      </div>
+
+      <!-- Button -->
+      <div class="flex md:justify-end">
+        <button
+          class="bg-blue-600 hover:bg-blue-700 text-white font-medium rounded-xl px-6 py-3 w-full md:w-auto flex items-center justify-center gap-2 cursor-pointer transform transition-transform duration-300 
+               hover:scale-105">
+          Book Now
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+              d="M4.5 12h15m0 0l-6.75-6.75M19.5 12l-6.75 6.75" />
+          </svg>
+        </button>
+      </div>
+
+    </form>
+  </div>
+</div>
+
+<!-- features section -->
+<section class="text-gray-600 body-font mt-12" id="service">
+  <div class="max-w-6xl mx-auto px-5 py-8">
+    <div class="flex flex-col items-center text-center mb-10">
+      <h1 class="sm:text-3xl text-4xl font-bold mb-2 text-gray-900 ">Top <span class="bg-gradient-to-r from-blue-200 to-blue-700 bg-clip-text text-transparent">services</span> we offer</h1>
+      <p class="lg:w-2/3 w-full leading-relaxed text-gray-500">In today's fast-paced world, your health deserves the utmost attention and convenience. That's why HealNet offers a suite of integrated services designed to cater to your healthcare needs digitally.</p>
+    </div>
+
+    <!-- grid: 6 columns so top boxes = 3 cols each, bottom boxes = 2 cols each -->
+    <div class="grid grid-cols-1 md:grid-cols-6 gap-6">
+      <!-- Top-left (spans 3) -->
+      <div class="md:col-span-3">
+        <div class="h-full bg-white border border-sky-100 rounded-2xl p-6 md:p-8 shadow-sm flex flex-col justify-start gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-sky-50 text-sky-600">
+              <!-- icon -->
+             <img src="./assest/Frame 5.png" alt="" srcset="">
+            </div>
+            <h3 class="text-sky-600 font-semibold">Online Consultations</h3>
+          </div>
+          <p class="text-sm text-gray-600">Consult with top doctors across various specialties via video or chat communication. Secure, private, and convenient.</p>
+        </div>
+      </div>
+
+      <!-- Top-right (spans 3) -->
+      <div class="md:col-span-3">
+        <div class="h-full bg-white border border-sky-100 rounded-2xl p-6 md:p-8 shadow-sm flex flex-col justify-start gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-sky-50 text-sky-600">
+              <!-- icon -->
+              <img src="./assest/Frame 5 (1).png" alt="" srcset="">
+            </div>
+            <h3 class="text-sky-600 font-semibold">Booking Appointments</h3>
+          </div>
+          <p class="text-sm text-gray-600">Choose the best time for an in-person visit with our easy-to-use scheduling system, or proceed with online consultation features.</p>
+        </div>
+      </div>
+
+      <!-- Bottom row: three equal boxes (each span 2) -->
+      <div class="md:col-span-2">
+        <div class="h-full bg-white border border-sky-100 rounded-2xl p-6 shadow-sm flex flex-col justify-start gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-sky-50 text-sky-600">
+              <img src="./assest/Frame 5 (2).png" alt="" srcset="">
+            </div>
+            <h4 class="text-sky-600 font-semibold">Prescriptions</h4>
+          </div>
+          <p class="text-sm text-gray-600">Receive and renew prescriptions digitally after your consultation with specialists.</p>
+        </div>
+      </div>
+
+      <div class="md:col-span-2">
+        <div class="h-full bg-white border border-sky-100 rounded-2xl p-6 shadow-sm flex flex-col justify-start gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-sky-50 text-sky-600">
+             <img src="./assest/Frame 5 (3).png" alt="" srcset="">
+            </div>
+            <h4 class="text-sky-600 font-semibold">Medical Notes</h4>
+          </div>
+          <p class="text-sm text-gray-600">Obtain necessary medical notes for work or school with only a few clicks of hassle.</p>
+        </div>
+      </div>
+
+      <div class="md:col-span-2">
+        <div class="h-full bg-white border border-sky-100 rounded-2xl p-6 shadow-sm flex flex-col justify-start gap-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 inline-flex items-center justify-center rounded-full bg-sky-50 text-sky-600">
+              <img src="./assest/Frame 5 (5).png" alt="" srcset="">
+            </div>
+            <h4 class="text-sky-600 font-semibold">Medicine Refills</h4>
+          </div>
+          <p class="text-sm text-gray-600">Skip the pharmacy queues and save time by ordering medicine refills online.</p>
+        </div>
+      </div>
+    </div>
+
+    </section>
+
+ <!-- eco section -->
+
+
+  <section class="w-full py-6 " id="find"><div class="max-w-6xl mx-auto border border-blue-300 rounded-3xl p-4 md:p-10 shadow-sm">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-10 items-center">
+
+      <div class="flex justify-center order-1 md:order-none">
+        <img src="./assest/Rectangle 7.png" class="rounded-xl shadow-md w-full max-w-md" />
+      </div>
+
+          <div class="text-center md:text-left">
+        <h2 class="text-2xl md:text-3xl font-semibold text-gray-800 mb-4 leading-snug">
+          <span class="bg-gradient-to-r from-blue-200 to-blue-700 bg-clip-text text-transparent">HealNet's Story:</span> Get to know us
+        </h2>
+        <p class="text-gray-600 leading-relaxed mb-6 text-sm md:text-base">
+          HealNet is more than just an online medical service; it's a movement towards accessible,
+          efficient, and compassionate healthcare for all. Founded by a team of visionary doctors,
+          healthcare professionals, and technology experts, we are driven by the mission to deliver
+          exceptional medical care directly to you, no matter where you are. Our platform is built
+          on the pillars of trust, innovation, and patient-centricity, ensuring that every interaction
+          is personalized and every treatment plan is tailored to your unique needs. With a network
+          of licensed practitioners from diverse medical fields, we guarantee comprehensive care
+          that's just a click away.
+        </p>
+        <button class="bg-blue-400 hover:bg-blue-700 text-white font-medium py-3 px-6 rounded-xl shadow w-full md:w-auto cursor-pointer transform transition-transform duration-300 hover:scale-105">
+          Learn more about us
+        </button>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- step section -->
+
+<section class="max-w-6xl mx-auto px-6 py-20" id="about">
+  <!-- Heading -->
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-bold">
+      How <span class="bg-gradient-to-r from-blue-200 to-blue-700 bg-clip-text text-transparent">our platform</span> works
+    </h2>
+    <p class="text-gray-500 max-w-2xl mx-auto mt-4">
+      Navigating your healthcare journey with HealNet is seamless. 
+      Just follow these steps mentioned below to proceed with your selected services.
+    </p>
+  </div>
+
+  <!-- Content Row -->
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+    
+    <!-- LEFT: Steps -->
+    <div class="space-y-10">
+
+      <!-- Step 1 -->
+      <div class="flex items-start">
+        <div class="w-20 h-10 flex items-center justify-center bg-blue-300 text-white 
+                    rounded-full text-xl font-semibold mr-6">
+          1
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Create Your Profile</h3>
+          <p class="text-gray-600 mt-2">
+            Sign up and fill in your medical history securely. 
+            Setting up your profile ensures you stay up-to-date with your medical processes.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="flex items-start">
+        <div class="w-18 h-10 flex items-center justify-center bg-blue-300 text-white 
+                    rounded-full text-xl font-semibold mr-6">
+          2
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Choose Your Service</h3>
+          <p class="text-gray-600 mt-2">
+            Select from our range of services and book a consultation. 
+            Booking with HealNet is simple and straightforward.
+          </p>
+        </div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="flex items-start">
+        <div class="w-19 h-10  flex items-center justify-center bg-blue-300 text-white 
+                    rounded-full text-xl font-semibold mr-6">
+          3
+        </div>
+        <div>
+          <h3 class="text-xl font-semibold">Meet Your Doctor</h3>
+          <p class="text-gray-600 mt-2">
+            Have a virtual consultation with one of our certified specialists, 
+            or visit in person if you opted for a physical check-up.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT: Doctor Image -->
+    <div class="relative flex justify-center">
+      <img 
+        src="./assest/Frame 18.png" 
+        alt="Doctor" 
+        class="rounded-xl shadow-lg w-full max-w-sm object-cover"
+      />
+
+      <!-- Badge -->
+      <div class="absolute bottom-4 left-40">
+        <img src="./assest/Frame 19.png" alt="" srcset="">
+      </div>
+    </div>
+
+  </div>
+</section>
+   <!-- per section -->
+<section class="max-w-7xl mx-auto px-6 py-20 ml-16 mr-16" id="blog">
+
+    <!-- Heading -->
+    <div class="text-center">
+        <h2 class="text-3xl md:text-4xl font-bold">
+            <span class="bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent">Patient Testimonials:</span><br />
+            Hear from Those We've Cared For
+        </h2>
+        <p class="text-gray-500 mt-4">
+            Discover the difference we make through the voices of those we've served:
+        </p>
+    </div>
+
+    <!-- Top Testimonials -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-14">
+
+        <!-- Card 1 -->
+        <div class="bg-sky-100 border-2 border-blue-300 rounded-2xl p-6 shadow-sm flex items-start gap-4 ">
+            <img src="./assest/Rectangle 8.png" 
+                 class="w-20 h-20 rounded-xl object-cover" />
+            <p class="text-gray-600">
+                “After my knee surgery, the convenience of online consultations made my recovery 
+                smoother than I could have imagined.”<br>
+                <span class="font-semibold text-gray-800">- Linda A.</span>
+            </p>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="bg-sky-100 border-2 border-blue-300 rounded-2xl p-6 shadow-sm flex items-start gap-4">
+            <img src="./assest/Rectangle 8 (1).png" 
+                 class="w-20 h-20 rounded-xl object-cover" />
+            <p class="text-gray-600">
+                “Managing chronic conditions like diabetes requires vigilance, but the medicine 
+                refill system has simplified my life.”<br>
+                <span class="font-semibold text-gray-800">- Henry B.</span>
+            </p>
+        </div>
+
+    </div>
+
+    <!-- Stats -->
+    <div class="grid grid-cols-2 md:grid-cols-4 text-center gap-10 mt-16 font-semibold">
+
+        <div>
+            <h3 class="text-3xl bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent font-bold">10,000+</h3>
+            <p class="text-gray-500 text-sm mt-1">Successful Consultations</p>
+        </div>
+
+        <div>
+            <h3 class="text-3xl bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent font-bold">2,500+</h3>
+            <p class="text-gray-500 text-sm mt-1">Healthcare Professionals</p>
+        </div>
+
+        <div>
+            <h3 class="text-3xl bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent font-bold">98%</h3>
+            <p class="text-gray-500 text-sm mt-1">Patient Satisfaction Rate</p>
+        </div>
+
+        <div>
+            <h3 class="text-3xl bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent font-bold">200+</h3>
+            <p class="text-gray-500 text-sm mt-1">Top Specialists</p>
+        </div>
+
+    </div>
+
+    <!-- Bottom Testimonials -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mt-16">
+
+        <!-- Card 3 -->
+        <div class="bg-sky-100 border-2 border-blue-300 rounded-2xl p-6 shadow-sm flex items-start gap-4">
+            <img src="./assest/Rectangle 8 (2).png" 
+                 class="w-20 h-20 rounded-xl object-cover" />
+            <p class="text-gray-600">
+                “The prescription refill system is a game-changer for managing my diabetes. 
+                It's efficient and completely hassle-free.”<br>
+                <span class="font-semibold text-gray-800">- Joshua T.</span>
+            </p>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="bg-sky-100 border-2 border-blue-300 rounded-2xl p-6 shadow-sm flex items-start gap-4">
+            <img src="./assest/Rectangle 8 (3).png" 
+                 class="w-20 h-20 rounded-xl object-cover" />
+            <p class="text-gray-600">
+                “Finding a doctor who understands all my health needs has never been easier. 
+                This platform changed my life.”<br>
+                <span class="font-semibold text-gray-800">- Samantha K.</span>
+            </p>
+        </div>
+
+    </div>
+
+</section>
+ <!-- card dection -->
+<section class="max-w-6xl mx-auto px-6 py-20" >
+
+    <!-- Heading -->
+    <div class="text-center max-w-3xl mx-auto">
+        <h2 class="text-3xl md:text-4xl font-bold">
+            <span class="text-blue-500">Masters of Medicine:</span><br>
+            Meet our team of specialists
+        </h2>
+        <p class="text-gray-500 mt-4">
+            Our team of specialists is at the forefront of medical innovation. Each specialist 
+            brings a unique blend of expertise, empathy, and experience to ensure that your 
+            health is in the best hands.
+        </p>
+    </div>
+
+  <div class="relative bg-gradient-to-br from-blue-400 to-blue-500 
+            rounded-3xl p-8 shadow-md mt-12 overflow-visible">
+
+    <!-- The Image going outside -->
+    <img src="./assest/Doctor-Free-PNG-Image 1.png"
+         class="absolute left-0 -top-6 w-44 h-60 md:w-56 object-contain drop-shadow-lg" />
+
+    <!-- Content box shifted right so image does not overlap -->
+    <div class="ml-44 md:ml-60 text-white">
+        <h3 class="text-2xl font-semibold">Dr. Sarah Johnson (Cardiologist)</h3>
+
+        <p class="mt-3">
+            Heart health is Dr. Wong’s passion, and her approach to cardiology integrates 
+            cutting-edge technology with compassionate care. She's a respected voice in 
+            heart disease prevention and a trusted partner to her patients.
+        </p>
+
+        <button class="mt-5 bg-sky-200 text-blue-600 px-5 py-2 rounded-xl font-medium 
+                        shadow flex items-center gap-2 hover:bg-blue-50 cursor-pointer transform transition-transform duration-300 
+               hover:scale-105">
+            Book appointment <span><img src="./assest/Vector (1).png" alt="" srcset=""></span>
+        </button>
+    </div>
+</div>
+
+
+
+    <!-- Card 2 -->
+    <div class="relative bg-gradient-to-br from-blue-400 to-blue-500 
+            rounded-3xl p-8 shadow-md mt-12 overflow-visible">
+
+    <img src="./assest/Doctor-PNG-Clipart 1.png"
+         class="absolute left-0 -top-6 w-44 h-60 md:w-56 object-contain drop-shadow-lg" />
+
+    <div class="ml-44 md:ml-60 text-white">
+        <h3 class="text-2xl font-semibold">Dr. Mark Lee (Dermatologist)</h3>
+
+        <p class="mt-3">
+            Dr. Lee is a leader in dermatology, known for his holistic approach and clinical 
+            excellence. His work has transformed patient-centered dermatological care.
+        </p>
+
+        <button class="mt-5 bg-sky-200 text-blue-600 px-5 py-2 rounded-xl font-medium 
+                        shadow flex items-center gap-2 hover:bg-blue-50 cursor-pointer transform transition-transform duration-300 
+               hover:scale-105">
+            Book appointment <span><img src="./assest/Vector (1).png" alt="" srcset=""></span>
+        </button>
+    </div>
+    
+</div>
+
+
+</section>
+<!-- 
+contact us section -->
+<section class="py-20 bg-white" id="cont">
+  <div class="max-w-4xl mx-auto text-center px-4">
+
+    <!-- Heading -->
+    <h1 class="text-4xl font-semibold text-gray-800 mb-4">
+      Reach our <span class="bg-gradient-to-r from-blue-700 to-blue-200 bg-clip-text text-transparent">Help Desk</span> for support
+    </h1>
+
+    <!-- Subtext -->
+    <p class="text-gray-500 mb-10">
+      Questions? Need assistance? Our dedicated support <br> team is here to help you every step of the way.
+    </p>
+
+    <!-- Form Row -->
+    <div class="flex flex-col md:flex-row items-center justify-center gap-4">
+
+      <!-- First Name Input -->
+      <div class="flex items-center border-2 border-sky-600 rounded-lg px-4 py-3 w-full md:w-64">
+       <img src="./assest/ic_round-email (3).png" alt="" srcset="">
+        <input type="text" placeholder="Enter Your First Name"
+               class="w-full outline-none placeholder-gray-400" />
+      </div>
+
+      <!-- Email Input -->
+      <div class="flex items-center border-2 border-sky-600 rounded-lg px-4 py-3 w-full md:w-64">
+       <img src="./assest/ic_round-email (4).png" alt="" srcset="">
+        <input type="email" placeholder="Enter Your Email Address"
+               class="w-full outline-none placeholder-gray-400" />
+      </div>
+
+      <!-- Button -->
+      <button class="bg-sky-500 hover:bg-sky-600 text-white font-medium px-8 py-3 rounded-lg  flex items-center gap-2  cursor-pointer transform transition-transform duration-300 hover:scale-110">
+        Contact us
+        <img src="/assest/Vector (2).png" alt="" srcset="">
+      </button>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- footer section -->
+<footer class="bg-[#F0F8FC] py-14">
+  <div class="max-w-7xl mx-auto px-6">
+
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 md:gap-12">
+
+      <!-- Logo + Text -->
+      <div>
+        <div class="flex items-center gap-2">
+          <img src="/assest/Group 23.png" alt="HealNet Logo" class="w-20 h-20  md:w-20 md:h-20">
+        </div>
+        <p class="text-gray-600 mt-4 leading-relaxed">
+          Experience personalized medical care from the comfort of your home.
+        </p>
+      </div>
+
+      <!-- Support -->
+      <div>
+        <h3 class="text-sky-600 font-semibold mb-4">Support</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li><a href="#">Getting Started</a></li>
+          <li><a href="#">FAQS</a></li>
+          <li><a href="#">Help Articles</a></li>
+          <li><a href="#">Report an issue</a></li>
+          <li><a href="#">Contact Help Desk</a></li>
+        </ul>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h3 class="text-sky-600 font-semibold mb-4">Services</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li><a href="#">Booking appointments</a></li>
+          <li><a href="#">Online consultations</a></li>
+          <li><a href="#">Prescriptions</a></li>
+          <li><a href="#">Medicine Refills</a></li>
+          <li><a href="#">Medical Notes</a></li>
+        </ul>
+      </div>
+
+      <!-- Legal -->
+      <div>
+        <h3 class="text-sky-600 font-semibold mb-4">Legal</h3>
+        <ul class="space-y-2 text-gray-700">
+          <li><a href="#">Terms & Conditions</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Cookie Notice</a></li>
+          <li><a href="#">Cookie Preferences</a></li>
+          <li><a href="#">Trust Center</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Divider with social icons -->
+<div class="border-t border-sky-200 mt-12 pt-6 flex flex-col md:flex-row justify-between items-center gap-4">
+
+      <!-- Social Icons inside divider -->
+      <div class="flex items-center gap-4 text-sky-600">
+        <a href="#" class="w-6 h-6">
+          <img src="./assest/ic_baseline-facebook.png" alt="facebook">
+        </a>
+        <a href="#" class="w-6 h-6">
+          <img src="./assest/Vector (3).png" alt="instagram">
+        </a>
+        <a href="#" class="w-6 h-6">
+          <img src="./assest/mdi_linkedin.png" alt="linkedin">
+        </a>
+        <a href="#" class="w-6 h-6">
+          <img src="./assest/Vector (4).png" alt="youtube">
+        </a>
+      </div>
+
+      <!-- Copyright -->
+      <p class="text-gray-500 text-sm">
+        HealNet 2024 © All Rights Reserved
+      </p>
+
+    </div>
+  </div>
+</footer>
+
+
+<script src="./app.js"></script>
+
+
+</body>
+</html>
